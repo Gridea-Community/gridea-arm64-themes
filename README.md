@@ -2,26 +2,28 @@
 
 简体中文 · [English](README.en.md)
 
-**仅适用于 [Gridea for ARM64](https://github.com/Gridea-Community/gridea-arm64)**。四款主题使用 ARM64 版的文章分类、SEO 描述和主题配置接口，不提供原版 Gridea 或其他分支的兼容支持。
+**仅适用于 [Gridea for ARM64](https://github.com/Gridea-Community/gridea-arm64)**，不支持原版 Gridea 或其他分支。
 
-| 主题 | 主要设置 | 更新日志 |
-| --- | --- | --- |
-| [Fly](themes/fly) | 皮肤、正文宽度、字号 | [Fly 版本记录](themes/fly/CHANGELOG.md) |
-| [Notes](themes/notes)（默认） | 字体、标题对齐、文章目录与配色 | [Notes 版本记录](themes/notes/CHANGELOG.md) |
-| [Paper](themes/paper) | 导航配色、翻页与阅读提示文案 | [Paper 版本记录](themes/paper/CHANGELOG.md) |
-| [Simple](themes/simple) | 侧栏宽度、封面圆角、菜单颜色 | [Simple 版本记录](themes/simple/CHANGELOG.md) |
+第一次使用？打开「主题」，选一款预览即可。四款主题都已内置，默认使用 Notes。只有在需要补装或手动升级时，才需要下载下面的 ZIP。
 
-## 安装与更新
+## 选一款适合你的主题
 
-主程序已内置四款主题，首次使用无需下载。已有站点不会因本仓库更新而自动替换主题。
+| 主题 | 你可以这样用 | 下载 | 版本说明 |
+| --- | --- | --- | --- |
+| [Fly](themes/fly) | 切换皮肤，调整正文宽度和字号，试出自己喜欢的阅读效果。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/fly-v1.0.0-arm64/fly-v1.0.0-arm64.zip) | [1.0.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/fly-v1.0.0-arm64) |
+| [Notes](themes/notes) | 写长文时开启文章目录，方便读者跳转章节。还可以调整字体和标题对齐方式。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/notes-v1.2.0-arm64/notes-v1.2.0-arm64.zip) | [1.2.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/notes-v1.2.0-arm64) |
+| [Paper](themes/paper) | 自定义导航配色，把「阅读全文」和翻页提示换成自己的说法。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/paper-v1.0.0-arm64/paper-v1.0.0-arm64.zip) | [1.0.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/paper-v1.0.0-arm64) |
+| [Simple](themes/simple) | 为侧栏留出合适的宽度，调整菜单颜色和封面圆角。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/simple-v1.1.0-arm64/simple-v1.1.0-arm64.zip) | [1.1.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/simple-v1.1.0-arm64) |
 
-1. 从 [Releases](https://github.com/Gridea-Community/gridea-arm64-themes/releases) 选择对应主题的 ZIP。若还没有独立发布包，可下载仓库源码并取出 `themes` 下所需的单个文件夹。
-2. 在 Gridea 中打开目标站点文件夹，退出应用，备份完整站点。若改过模板、样式或图片，请先对比差异。
-3. 将旧主题移出站点目录，再将新主题放入站点的 `themes` 目录。例如 Notes 应为 `themes/notes/config.json`，不要多套一层文件夹。保留站点的自定义配置。
-4. 重新打开 Gridea，在「主题」中选择并预览。检查首页、文章、分类和搜索，再同步发布。需要回退时退出应用并恢复备份。
+## 给已有站点更新主题
 
-## 维护与反馈
+升级主程序不会覆盖已有主题。若已在使用表中的版本，无需重复安装。每款主题独立更新，只需下载你正在使用的那一款。
 
-四款主题分别维护版本、标签和安装包。参见[维护说明](CONTRIBUTING.md)。[提交问题](https://github.com/Gridea-Community/gridea-arm64-themes/issues)时请注明主题、主题版本、主程序版本和复现步骤，勿上传站点密钥。
+1. 点击表中的「下载 ZIP」并解压。要查找旧版本或 SHA-256 校验文件，请打开对应的「版本说明」。
+2. 在 Gridea 中打开目标站点文件夹，退出应用，备份整个站点。如果改过模板、样式或图片，请先对比差异，保留自己的改动。
+3. 将旧主题文件夹移到站点之外，再把解压出的同名文件夹放到站点的 `themes` 目录。以 Notes 为例，正确路径是 `themes/notes/config.json`。不要多套一层文件夹，也不要替换站点的配置文件。
+4. 重新打开 Gridea，选择主题，预览首页、文章、分类和搜索。确认正常后再同步。如需回退，退出应用并恢复备份。
 
-主题基于 EryouHao 的原作，由 Gridea Community 维护 ARM64 适配版。参见[来源与许可](NOTICE.md)。
+[反馈问题](https://github.com/Gridea-Community/gridea-arm64-themes/issues)时请注明主题名称、主题版本、主程序版本和复现步骤，勿上传站点密钥。
+
+原作 EryouHao · [来源与许可](NOTICE.md) · [参与维护](CONTRIBUTING.md)

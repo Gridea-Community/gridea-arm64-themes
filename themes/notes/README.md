@@ -2,8 +2,12 @@
 
 **仅适用于 Gridea for ARM64 · Exclusively for Gridea for ARM64**
 
-主程序默认主题。可设置字体、标题对齐方式和文章目录。
+写长文时开启文章目录，方便读者跳转章节。还可以调整字体和标题对齐方式。
 
-安装路径为站点下的 `themes/notes/`。保留文件夹名称，以便沿用已有配置。
+[下载 Notes 1.2.0-arm64（ZIP）](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/notes-v1.2.0-arm64/notes-v1.2.0-arm64.zip) · [版本说明与校验文件](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/notes-v1.2.0-arm64)
+
+如果「主题」中已经有 Notes，可以直接选择并预览。手动更新前请备份站点。解压后，将 `notes` 文件夹放入目标站点的 `themes` 目录，确认路径为 `themes/notes/config.json`。
+
+Add a table of contents to long posts and choose fonts and title alignment. [Installation guide](../../README.en.md)
 
 [安装与升级](../../README.md) · [更新日志](CHANGELOG.md) · [原作 / EryouHao](https://github.com/getgridea/gridea-theme-notes)

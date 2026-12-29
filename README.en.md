@@ -2,22 +2,28 @@
 
 [简体中文](README.md) · English
 
-**Exclusively for [Gridea for ARM64](https://github.com/Gridea-Community/gridea-arm64).** The themes use the ARM64 edition's category, SEO and configuration features. Upstream Gridea and other forks are unsupported.
+**Exclusively for [Gridea for ARM64](https://github.com/Gridea-Community/gridea-arm64).** Other editions of Gridea are unsupported.
 
-| Theme | Customization |
-| --- | --- |
-| [Fly](themes/fly) | Skins, content width and text size |
-| [Notes](themes/notes) (default) | Fonts, title alignment, table of contents and colors |
-| [Paper](themes/paper) | Navigation colors, pagination and reading labels |
-| [Simple](themes/simple) | Sidebar width, cover corners and menu colors |
+All four themes come with the app. Open Themes to try one, or start with Notes, the default. Download a ZIP only to restore a missing theme or update an existing site.
 
-## Installation and updates
+## Choose a theme
 
-All four themes ship with the app. Existing sites keep their local copies. Each theme has its own version, changelog and ZIP.
+| Theme | What you can do | Download | Release notes |
+| --- | --- | --- | --- |
+| [Fly](themes/fly) | Try different skins and adjust the reading width and font size. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/fly-v1.0.0-arm64/fly-v1.0.0-arm64.zip) | [1.0.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/fly-v1.0.0-arm64) |
+| [Notes](themes/notes) | Add a table of contents to long posts and choose fonts and title alignment. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/notes-v1.2.0-arm64/notes-v1.2.0-arm64.zip) | [1.2.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/notes-v1.2.0-arm64) |
+| [Paper](themes/paper) | Choose navigation colors and write your own labels for reading more and turning pages. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/paper-v1.0.0-arm64/paper-v1.0.0-arm64.zip) | [1.0.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/paper-v1.0.0-arm64) |
+| [Simple](themes/simple) | Adjust the sidebar width, menu colors and cover corners. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/simple-v1.1.0-arm64/simple-v1.1.0-arm64.zip) | [1.1.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/simple-v1.1.0-arm64) |
 
-1. Choose a theme ZIP from [Releases](https://github.com/Gridea-Community/gridea-arm64-themes/releases). Before the first release, extract the desired directory from the source archive under `themes/`.
-2. Open the target site folder, quit Gridea and back up the entire site. Compare any locally edited templates, styles or images first.
-3. Move the old theme outside the site. Install the replacement at the same path, for example `themes/notes/config.json`. Keep your site settings.
-4. Reopen Gridea, select the theme and preview posts, categories and search before syncing. Quit and restore the backup to roll back.
+## Update an existing site
 
-See [credits and licensing](NOTICE.md). Include the app and theme versions in [issue reports](https://github.com/Gridea-Community/gridea-arm64-themes/issues).
+App upgrades leave your installed themes untouched. If your theme already matches the version above, you can skip the download.
+
+1. Download and unzip the matching ZIP. Open the release notes for SHA-256 checksums.
+2. Open the target site folder in Gridea, quit the app and back up the entire site. Save any edits to templates, styles or images.
+3. Move the old theme outside the site and put the extracted folder under `themes`. Check the path, for example `themes/notes/config.json`. Keep your site configuration files.
+4. Reopen Gridea and preview the homepage, posts, categories and search before syncing. Quit and restore the backup to roll back.
+
+[Report a problem](https://github.com/Gridea-Community/gridea-arm64-themes/issues) with your theme name, theme version, app version and steps to reproduce. Never share site credentials.
+
+Original themes by EryouHao · [Credits and licensing](NOTICE.md) · [Contributing](CONTRIBUTING.md)
