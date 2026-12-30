@@ -17,7 +17,9 @@ All four themes come with the app. Open Themes to try one, or start with Notes, 
 
 ## Update an existing site
 
-App upgrades leave your installed themes untouched. If your theme already matches the version above, you can skip the download.
+**Gridea for ARM64 v0.1.10+** · Fly, Notes, Paper and Simple come with the app for offline use. New sites start with Notes. Open **Themes → Theme updates** to check each theme independently. Confirming an update creates a backup you can restore on the same page. App upgrades leave existing themes and settings intact.
+
+The bundled versions may differ from the individual releases listed above. If your files have changed or the app cannot verify their origin, follow these steps to update manually.
 
 1. Download and unzip the matching ZIP. Open the release notes for SHA-256 checksums.
 2. Open the target site folder in Gridea, quit the app and back up the entire site. Save any edits to templates, styles or images.

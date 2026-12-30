@@ -11,3 +11,7 @@
 Choose navigation colors and write your own labels for reading more and turning pages. [Installation guide](../../README.en.md)
 
 [安装与升级](../../README.md) · [更新日志](CHANGELOG.md) · [原作 / EryouHao](https://github.com/getgridea/gridea-theme-paper)
+
+v0.1.10 起可在「主题 → 主题更新」检查本主题的独立版本。
+
+On v0.1.10 or later, check for this theme in **Themes → Theme updates**.

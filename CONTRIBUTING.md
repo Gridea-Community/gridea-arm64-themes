@@ -7,3 +7,5 @@
 3. 发布前确认 GitHub CLI 已登录，工作区干净且当前提交与远端 master 一致。标签前缀必须是文件夹名，v 后必须与 config.json 的 version 一致。
 4. 确认发布后运行 `./scripts/release.sh notes-v1.2.0-arm64`（以 Notes 为例）。此命令创建公开标签和 Release，只上传该主题的 ZIP 和 SHA-256 文件。已经发布的标签不复用。普通提交不会触发发布。
 5. 主程序按需选取已验证的版本，核对校验值后更新内置副本。不要把用户站点指向源码目录。
+
+主程序使用 themes.lock.json 锁定随包版本。发布新版主题不会改动已安装站点。保留归档顶层目录及 config.json 的 repository 标识，确保 GitHub Release 包含对应 ZIP 和 SHA-256，再用主程序的主题更新页面验证。
