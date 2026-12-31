@@ -1,0 +1,26 @@
+{
+  "fly": {
+    "notes": "仅适用于 Gridea for ARM64。每款主题单独下载，安装前请备份。旧客户端如无法在线更新，请手动替换对应主题目录。\n\n四款主题的文章页统一改用 Twikoo 2.0.24，移除旧评论组件。在「主题 → 自定义配置 → Twikoo」填写公开的服务地址（HTTPS）或腾讯云环境 ID，按需填写地域。留空或清空地址即可关闭评论。请勿填写密钥。保存后重新生成站点。旧评论数据需自行迁移。\n\nFor Gridea for ARM64 only. Back up your site and install the ZIP for your theme. All four themes now use Twikoo. Under theme customization, enter the public Twikoo HTTPS endpoint or CloudBase environment ID and optional region. Leave the endpoint blank to disable comments. Never enter secrets. Regenerate the site after saving. Previous comments are not imported automatically.\n",
+    "release": "themes-v1.1.0",
+    "sha256": "f7f2c415f0aecbcb94ee63bdd451127f007941c4b24f104caf353b42bdb9fba1",
+    "version": "1.0.1-arm64"
+  },
+  "notes": {
+    "notes": "仅适用于 Gridea for ARM64。每款主题单独下载，安装前请备份。旧客户端如无法在线更新，请手动替换对应主题目录。\n\n四款主题的文章页统一改用 Twikoo 2.0.24，移除旧评论组件。在「主题 → 自定义配置 → Twikoo」填写公开的服务地址（HTTPS）或腾讯云环境 ID，按需填写地域。留空或清空地址即可关闭评论。请勿填写密钥。保存后重新生成站点。旧评论数据需自行迁移。\n\nFor Gridea for ARM64 only. Back up your site and install the ZIP for your theme. All four themes now use Twikoo. Under theme customization, enter the public Twikoo HTTPS endpoint or CloudBase environment ID and optional region. Leave the endpoint blank to disable comments. Never enter secrets. Regenerate the site after saving. Previous comments are not imported automatically.\n",
+    "release": "themes-v1.1.0",
+    "sha256": "60e27861a469e749c24838ce67308706d09f2220062258a396d2bc5005579ae2",
+    "version": "1.2.1-arm64"
+  },
+  "paper": {
+    "notes": "仅适用于 Gridea for ARM64。每款主题单独下载，安装前请备份。旧客户端如无法在线更新，请手动替换对应主题目录。\n\n四款主题的文章页统一改用 Twikoo 2.0.24，移除旧评论组件。在「主题 → 自定义配置 → Twikoo」填写公开的服务地址（HTTPS）或腾讯云环境 ID，按需填写地域。留空或清空地址即可关闭评论。请勿填写密钥。保存后重新生成站点。旧评论数据需自行迁移。\n\nFor Gridea for ARM64 only. Back up your site and install the ZIP for your theme. All four themes now use Twikoo. Under theme customization, enter the public Twikoo HTTPS endpoint or CloudBase environment ID and optional region. Leave the endpoint blank to disable comments. Never enter secrets. Regenerate the site after saving. Previous comments are not imported automatically.\n",
+    "release": "themes-v1.1.0",
+    "sha256": "193aa9a64229351f6e95056d773ac10fc1308599317d6fc0df6f52f08247d11a",
+    "version": "1.0.1-arm64"
+  },
+  "simple": {
+    "notes": "仅适用于 Gridea for ARM64。每款主题单独下载，安装前请备份。旧客户端如无法在线更新，请手动替换对应主题目录。\n\n四款主题的文章页统一改用 Twikoo 2.0.24，移除旧评论组件。在「主题 → 自定义配置 → Twikoo」填写公开的服务地址（HTTPS）或腾讯云环境 ID，按需填写地域。留空或清空地址即可关闭评论。请勿填写密钥。保存后重新生成站点。旧评论数据需自行迁移。\n\nFor Gridea for ARM64 only. Back up your site and install the ZIP for your theme. All four themes now use Twikoo. Under theme customization, enter the public Twikoo HTTPS endpoint or CloudBase environment ID and optional region. Leave the endpoint blank to disable comments. Never enter secrets. Regenerate the site after saving. Previous comments are not imported automatically.\n",
+    "release": "themes-v1.1.0",
+    "sha256": "ff41161c795e1d2339822a94b3b90b345a2b64b8bae6f53a44eba96824a18681",
+    "version": "1.1.1-arm64"
+  }
+}
