@@ -40,15 +40,7 @@
 <link rel="shortcut icon" href="<%= themeConfig.domain %>/favicon.ico?v=<%= site.utils.now %>">
 <link rel="stylesheet" href="<%= themeConfig.domain %>/styles/main.css">
 
-<% if (typeof commentSetting !== 'undefined' && commentSetting.showComment) { %>
-  <% if (commentSetting.commentPlatform === 'gitalk') { %>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css" />
-  <% } %>
 
-  <% if (commentSetting.commentPlatform === 'disqus') { %>
-    <link rel="stylesheet" href="https://unpkg.com/disqusjs@1.1/dist/disqusjs.css" />
-  <% } %>
-<% } %>
 
 <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 

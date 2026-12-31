@@ -68,14 +68,20 @@
           </div>
         <% } %>
 
-        <% if (typeof commentSetting !== 'undefined' && commentSetting.showComment) { %>
-          <% if (commentSetting.commentPlatform === 'gitalk') { %>
-            <%- include('./includes/gitalk') %>
-          <% } %>
-
-          <% if (commentSetting.commentPlatform === 'disqus') { %>
-            <%- include('./includes/disqus') %>
-          <% } %>
+        <% const twikooEnv = String(site.customConfig.twikooEnvId || '').trim()
+           if (twikooEnv) { %>
+          <div id="twikoo" data-env="<%= twikooEnv %>" data-region="<%= String(site.customConfig.twikooRegion || '').trim() %>"></div>
+          <script src="https://cdn.jsdelivr.net/npm/twikoo@2.0.24/dist/twikoo.all.min.js" integrity="sha384-XYKvlac4E8sf2AQXfvorOpRGM5yYu+yWts29ocPdGgGaa1Vcr6A5v8smnngXzJdf" crossorigin="anonymous"></script>
+          <script>
+            (function () {
+              var box = document.getElementById('twikoo')
+              function failed() { box.textContent = '评论加载失败，请稍后重试。' }
+              if (!window.twikoo) return failed()
+              var options = { el: '#twikoo', envId: box.dataset.env }
+              if (box.dataset.region) options.region = box.dataset.region
+              window.twikoo.init(options).catch(failed)
+            })()
+          </script>
         <% } %>
 
         <%- include('./includes/footer') %>

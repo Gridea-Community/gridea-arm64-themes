@@ -1,6 +1,6 @@
 {
   "name": "Paper",
-  "version": "1.0.0-arm64",
+  "version": "1.0.1-arm64",
   "author": "EryouHao",
   "repository": "https://github.com/Gridea-Community/gridea-arm64-themes/tree/master/themes/paper",
   "customConfig": [
@@ -189,6 +189,22 @@
       "group": "文章分类",
       "value": false,
       "type": "switch"
+    },
+    {
+      "name": "twikooEnvId",
+      "label": "服务地址或环境 ID",
+      "group": "Twikoo",
+      "value": "",
+      "type": "input",
+      "note": "填写公开的 HTTPS 地址或腾讯云环境 ID，留空关闭评论。请勿填写密钥。"
+    },
+    {
+      "name": "twikooRegion",
+      "label": "腾讯云地域",
+      "group": "Twikoo",
+      "value": "",
+      "type": "input",
+      "note": "选填，例如 ap-guangzhou"
     }
   ]
 }

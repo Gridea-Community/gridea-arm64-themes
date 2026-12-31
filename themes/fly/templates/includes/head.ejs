@@ -43,15 +43,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.10.0/katex.min.css">
 <link rel="stylesheet" href="<%= themeConfig.domain %>/styles/main.css">
 
-<% if (typeof commentSetting !== 'undefined' && commentSetting.showComment) { %>
-  <% if (commentSetting.commentPlatform === 'gitalk') { %>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css" />
-  <% } %>
 
-  <% if (commentSetting.commentPlatform === 'disqus') { %>
-    <link rel="stylesheet" href="https://unpkg.com/disqusjs@1.1/dist/disqusjs.css" />
-  <% } %>
-<% } %>
 
 <script src="//cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.5.1/build/highlight.min.js"></script>
 

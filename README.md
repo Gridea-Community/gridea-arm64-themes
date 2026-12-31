@@ -10,10 +10,14 @@
 
 | 主题 | 你可以这样用 | 下载 | 版本说明 |
 | --- | --- | --- | --- |
-| [Fly](themes/fly) | 切换皮肤，调整正文宽度和字号，试出自己喜欢的阅读效果。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/fly-v1.0.0-arm64/fly-v1.0.0-arm64.zip) | [1.0.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/fly-v1.0.0-arm64) |
-| [Notes](themes/notes) | 写长文时开启文章目录，方便读者跳转章节。还可以调整字体和标题对齐方式。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/notes-v1.2.0-arm64/notes-v1.2.0-arm64.zip) | [1.2.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/notes-v1.2.0-arm64) |
-| [Paper](themes/paper) | 自定义导航配色，把「阅读全文」和翻页提示换成自己的说法。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/paper-v1.0.0-arm64/paper-v1.0.0-arm64.zip) | [1.0.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/paper-v1.0.0-arm64) |
-| [Simple](themes/simple) | 为侧栏留出合适的宽度，调整菜单颜色和封面圆角。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/simple-v1.1.0-arm64/simple-v1.1.0-arm64.zip) | [1.1.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/simple-v1.1.0-arm64) |
+| [Fly](themes/fly) | 切换皮肤，调整正文宽度和字号，试出自己喜欢的阅读效果。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/themes-v1.1.0/fly-v1.0.1-arm64.zip) | [1.0.1-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/themes-v1.1.0) |
+| [Notes](themes/notes) | 写长文时开启文章目录，方便读者跳转章节。还可以调整字体和标题对齐方式。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/themes-v1.1.0/notes-v1.2.1-arm64.zip) | [1.2.1-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/themes-v1.1.0) |
+| [Paper](themes/paper) | 自定义导航配色，把「阅读全文」和翻页提示换成自己的说法。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/themes-v1.1.0/paper-v1.0.1-arm64.zip) | [1.0.1-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/themes-v1.1.0) |
+| [Simple](themes/simple) | 为侧栏留出合适的宽度，调整菜单颜色和封面圆角。 | [下载 ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/themes-v1.1.0/simple-v1.1.1-arm64.zip) | [1.1.1-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/themes-v1.1.0) |
+
+## Twikoo
+
+在「主题 → 自定义配置 → Twikoo」填写公开的服务地址（HTTPS）或腾讯云环境 ID，按需填写地域。留空或清空地址即可关闭评论。请勿填写密钥。保存后重新生成站点。旧评论数据需自行迁移。
 
 ## 给已有站点更新主题
 

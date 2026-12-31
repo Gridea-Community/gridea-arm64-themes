@@ -10,10 +10,14 @@ All four themes come with the app. Open Themes to try one, or start with Notes, 
 
 | Theme | What you can do | Download | Release notes |
 | --- | --- | --- | --- |
-| [Fly](themes/fly) | Try different skins and adjust the reading width and font size. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/fly-v1.0.0-arm64/fly-v1.0.0-arm64.zip) | [1.0.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/fly-v1.0.0-arm64) |
-| [Notes](themes/notes) | Add a table of contents to long posts and choose fonts and title alignment. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/notes-v1.2.0-arm64/notes-v1.2.0-arm64.zip) | [1.2.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/notes-v1.2.0-arm64) |
-| [Paper](themes/paper) | Choose navigation colors and write your own labels for reading more and turning pages. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/paper-v1.0.0-arm64/paper-v1.0.0-arm64.zip) | [1.0.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/paper-v1.0.0-arm64) |
-| [Simple](themes/simple) | Adjust the sidebar width, menu colors and cover corners. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/simple-v1.1.0-arm64/simple-v1.1.0-arm64.zip) | [1.1.0-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/simple-v1.1.0-arm64) |
+| [Fly](themes/fly) | Try different skins and adjust the reading width and font size. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/themes-v1.1.0/fly-v1.0.1-arm64.zip) | [1.0.1-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/themes-v1.1.0) |
+| [Notes](themes/notes) | Add a table of contents to long posts and choose fonts and title alignment. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/themes-v1.1.0/notes-v1.2.1-arm64.zip) | [1.2.1-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/themes-v1.1.0) |
+| [Paper](themes/paper) | Choose navigation colors and write your own labels for reading more and turning pages. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/themes-v1.1.0/paper-v1.0.1-arm64.zip) | [1.0.1-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/themes-v1.1.0) |
+| [Simple](themes/simple) | Adjust the sidebar width, menu colors and cover corners. | [ZIP](https://github.com/Gridea-Community/gridea-arm64-themes/releases/download/themes-v1.1.0/simple-v1.1.1-arm64.zip) | [1.1.1-arm64](https://github.com/Gridea-Community/gridea-arm64-themes/releases/tag/themes-v1.1.0) |
+
+## Twikoo
+
+Under theme customization, enter the public Twikoo HTTPS endpoint or CloudBase environment ID and optional region. Leave the endpoint blank to disable comments. Never enter secrets. Regenerate the site after saving. Previous comments are not imported automatically.
 
 ## Update an existing site
 
